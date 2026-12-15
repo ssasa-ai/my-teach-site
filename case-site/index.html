@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>郑慧然 · 个人教学网站</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== 01 首屏 ==================== -->
+  <section class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <nav class="topbar">
+        <span class="topbar__brand">郑慧然 · 教学空间</span>
+        <div class="topbar__links">
+          <a href="#about">关于我</a>
+          <a href="#courses">我的课程</a>
+          <a href="#stats">数据统计</a>
+          <a href="#contact">联系方式</a>
+        </div>
+      </nav>
+
+      <div class="hero__grid">
+        <div class="hero__text reveal">
+          <p class="hero__tag">信息安全技术应用 · 教学与实践</p>
+          <h1 class="hero__name">郑慧然</h1>
+          <p class="hero__line">把复杂的安全知识讲清楚，把抽象的技术变成可以动手的课堂。</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#courses">查看我的课程</a>
+            <a class="btn btn--ghost" href="#contact">联系我</a>
+          </div>
+        </div>
+
+        <!-- 首屏大图位置：把 CSS 中的 IMG_HERO 换成你的图片地址即可 -->
+        <div class="hero__media reveal" style="--d:.12s">
+          <span class="hero__corner hero__corner--tl"></span>
+          <span class="hero__corner hero__corner--br"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 02 关于我 ==================== -->
+  <section class="section about" id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-head__index">01 / 关于我</span>
+        <h2>用工程思维，做有温度的教学</h2>
+        <p>一名在读的信息安全专业学生，也是一名愿意把技术讲给同学听的教学实践者。</p>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p>
+            我是郑州信息科技职业学院人工智能与信息安全学院信息安全技术应用专业的学生。
+            从密码学原理到系统加固，从漏洞复现到应急响应，我习惯把每一个知识点拆成
+            「为什么需要、怎么做到、出错会怎样」三步来讲，让听的人不只记住结论，还能自己动手复现。
+          </p>
+          <p>
+            课堂之外，我长期参与课程实验环境搭建与同学的技术答疑，也把课上的内容整理成
+            可运行的靶场案例与前端作品。我相信安全不是一个吓人的词，而是一套可以被理解、
+            被练习、被掌握的方法。
+          </p>
+
+          <ul class="about__list">
+            <li><span>姓　　名</span>郑慧然</li>
+            <li><span>所在院校</span>郑州信息科技职业学院</li>
+            <li><span>所在院系</span>人工智能与信息安全学院</li>
+            <li><span>专业方向</span>信息安全技术应用</li>
+            <li><span>关注领域</span>网络攻防 · 渗透测试 · 前端开发</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 03 我的课程 ==================== -->
+  <section class="section courses" id="courses">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-head__index">02 / 我的课程</span>
+        <h2>三门课，从原理到落地</h2>
+        <p>理论打底，靶场验证，作品收尾——每一门课都以「能独立做出东西」为终点。</p>
+      </div>
+
+      <div class="courses__grid">
+        <article class="card reveal">
+          <span class="card__no">课程 01</span>
+          <h3>信息安全技术基础</h3>
+          <p>
+            从密码学基础、身份认证到访问控制与风险评估，用生活中的案例讲清
+            机密性、完整性、可用性这三条底线，建立完整的安全世界观。
+          </p>
+          <div class="card__meta">
+            <span>48 课时</span>
+            <span>理论 + 实验</span>
+            <span>入门必修</span>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.1s">
+          <span class="card__no">课程 02</span>
+          <h3>网络攻防与渗透测试</h3>
+          <p>
+            以虚拟靶场为载体，完整走一遍信息收集、漏洞验证、权限提升与安全加固的闭环，
+            在合法授权的环境里理解攻击者的思路，也理解防守者的责任。
+          </p>
+          <div class="card__meta">
+            <span>32 课时</span>
+            <span>靶场实训</span>
+            <span>项目驱动</span>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.2s">
+          <span class="card__no">课程 03</span>
+          <h3>前端开发入门</h3>
+          <p>
+            只用原生三件套：结构、样式、交互。从静态页面写到滚动动画与响应式布局，
+            课程结束时每个人都拥有一个能挂在网上的个人主页。
+          </p>
+          <div class="card__meta">
+            <span>40 课时</span>
+            <span>无框架手写</span>
+            <span>作品产出</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 04 数据统计 ==================== -->
+  <section class="section stats" id="stats">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-head__index">03 / 数据统计</span>
+        <h2>一点可以量化的积累</h2>
+      </div>
+
+      <div class="stats__grid">
+        <div class="stat reveal">
+          <div class="stat__num" data-target="260" data-suffix="+">260+</div>
+          <p class="stat__label">累计授课课时</p>
+        </div>
+        <div class="stat reveal" style="--d:.1s">
+          <div class="stat__num" data-target="180" data-suffix="+">180+</div>
+          <p class="stat__label">指导与答疑人次</p>
+        </div>
+        <div class="stat reveal" style="--d:.2s">
+          <div class="stat__num" data-target="36" data-suffix="">36</div>
+          <p class="stat__label">课程实验与作品</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 05 联系方式 ==================== -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-head__index">04 / 联系方式</span>
+        <h2>欢迎交流与合作</h2>
+        <p>课程建议、实验环境问题、项目协作，都可以直接发邮件给我。</p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__card reveal">
+          <div class="contact__row">
+            <span>姓　　名</span>
+            <strong>郑慧然</strong>
+          </div>
+          <div class="contact__row">
+            <span>单　　位</span>
+            <strong>郑州信息科技职业学院</strong>
+          </div>
+          <div class="contact__row">
+            <span>院　　系</span>
+            <strong>人工智能与信息安全学院</strong>
+          </div>
+          <div class="contact__row">
+            <span>电子邮箱</span>
+            <strong class="contact__mail">3268202847@qq.com</strong>
+          </div>
+          <button class="btn btn--ghost copy-btn" type="button" data-copy="3268202847@qq.com">
+            复制邮箱地址
+          </button>
+        </div>
+
+        <div class="contact__card reveal" style="--d:.12s">
+          <ul class="contact__tips">
+            <li>邮件主题请写明来意，例如「课程咨询 · 信息安全技术基础」。</li>
+            <li>关于实验环境与靶场配置的问题，请附上报错截图与系统版本。</li>
+            <li>课程资料与课件如需转载，请先来信说明用途。</li>
+            <li>一般会在两个工作日内回复，节假日可能稍有延迟。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="foot">
+        <span>郑慧然 · 个人教学网站</span>
+        <span>© <span id="year">2026</span> 郑州信息科技职业学院 人工智能与信息安全学院</span>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
